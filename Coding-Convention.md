@@ -33,11 +33,11 @@ public - protected - private 순으로 작성
 
 -메게변수는 붙이지 않는다
 >예시
-public class SampleClass
+><pre><code>public class SampleClass
 >{
 >    public void SampleFunction(float sampleVariable) { }
 >    public float _sampleFloat;
->}
+>}</pre></code>
 
 -변수/함수이름은 기능을 의미하도록 만든다
 
