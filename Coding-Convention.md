@@ -2,11 +2,12 @@
 =============
 협업과 코드 해석을 위해 FPSWithTower를 제작할 때 사용되는 코딩 규칙을 정리해둔 문서
 
+읽기 쉬운 코드 작성을 목표로 작성됨
 
 함수 및 변수 작성 순서
 =============
 public - protected - private 순으로 작성
-
+>예시
 <pre><code>public class SampleClass
 {
     public void SamplePublicFunction(){ }
