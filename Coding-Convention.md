@@ -25,8 +25,6 @@ public - protected - private 순으로 작성
 =============
 ### 모든 함수/변수는 파스칼과 카멜방식을 합쳐서 사용한다
 
--클래스는 대문자부터 작성한다
-
 -함수는 대문자부터 작성한다
 
 -변수는 소문자부터 작성한다
@@ -35,6 +33,11 @@ public - protected - private 순으로 작성
 
 -메게변수는 붙이지 않는다
 >예시
+public class SampleClass
+>{
+>    public void SampleFunction(float sampleVariable) { }
+>    public float _sampleFloat;
+>}
 
 -변수/함수이름은 기능을 의미하도록 만든다
 
@@ -54,6 +57,7 @@ var사용은 지양하되 아래와 같은 상황에서는 사용이 권장된�
 
 속도 등 기획적인 측면에서 수정 필요하지만 외부클래스에서의 접근 불가능한 변수들은 SerializeField
 
+클래스는 대문자부터 작성한다
 인터페이스는 앞에 I붙이기
 추상클래스는 앞에 A붙이기
 열거형은 앞에 E붙이기
