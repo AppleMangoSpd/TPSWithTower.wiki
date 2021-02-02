@@ -2,8 +2,7 @@
 =============
 public - protected - private 순으로 작성
 
-<pre><code>
-public class SampleClass
+<pre><code>public class SampleClass
 {
     public void SamplePublicFunction(){ }
  
