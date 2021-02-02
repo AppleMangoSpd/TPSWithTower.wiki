@@ -1,3 +1,5 @@
+함수 및 변수 작성 순서
+=============
 public - protected - private 순으로 작성
 
 <pre class="csharp" style="font-family:monospace;"><span style="color: #0600FF; font-weight: bold;">public</span> <span style="color: #6666cc; font-weight: bold;">class</span> SampleClass
