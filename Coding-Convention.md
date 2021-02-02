@@ -10,8 +10,7 @@ public - protected - private 순으로 작성
 >예시
 ><pre><code>public class SampleClass
 >{
->    public void SamplePublicFunction(){ }
-> 
+>    public void SamplePublicFunction(){ } 
 >    public float _publicFloat;
 > 
 >    protected void SampleProtectedFunction(){ }
