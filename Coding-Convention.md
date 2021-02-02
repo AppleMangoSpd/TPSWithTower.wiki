@@ -8,19 +8,19 @@
 =============
 public - protected - private 순으로 작성
 >예시
-<pre><code>public class SampleClass
-{
-    public void SamplePublicFunction(){ }
- 
-    public float _publicFloat;
- 
-    protected void SampleProtectedFunction(){ }
-    protected float _protectedFloat;
- 
-    private void SamplePrivateFunction() { }
-    private float _privateFloat;
-}
-</code></pre>
+><pre><code>public class SampleClass
+>{
+>    public void SamplePublicFunction(){ }
+> 
+>    public float _publicFloat;
+> 
+>    protected void SampleProtectedFunction(){ }
+>    protected float _protectedFloat;
+> 
+>    private void SamplePrivateFunction() { }
+>    private float _privateFloat;
+>}
+></code></pre>
 
 함수 및 변수 네이밍 규칙
 =============
