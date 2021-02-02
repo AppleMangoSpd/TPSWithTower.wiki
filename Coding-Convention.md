@@ -13,13 +13,13 @@ public - protected - private 순으로 작성
     <span style="color: #0600FF; font-weight: bold;">private</span> <span style="color: #6666cc; font-weight: bold;">float</span> _privateFloat<span style="color: #008000;">;</span>
 <span style="color: #008000;">&#125;</span></pre>
 
-함수변수위치
 
-클래스는 대문자부터
-함수는 대문자부터
-변수는 소문자부터
-멤버변수는 _붙이기
-모든 함수/변수는 카멜방식 사용
+네이밍 규칙
+-클래스는 대문자부터
+-함수는 대문자부터
+-변수는 소문자부터
+-멤버변수는 _붙이기
+-모든 함수/변수는 카멜방식 사용
 
 var사용 자제
 -
