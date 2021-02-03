@@ -60,11 +60,8 @@
 - 좌표 등을 표기할 때 변수의 X, Y는 마지막에 _와 함께 붙인다
 >예시
 ><pre><code>
->public class NamingSampleClass
->{
 >    public float _coord_X;
 >    public float _coord_Y;
->}
 ></pre></code>
 
 
@@ -72,8 +69,10 @@ var
 =============
 - var사용은 지양하되 아래와 같은 상황에서는 사용이 권장된다.
    - 객체 생성시에는 뒤에 자료형이 명시됨으로 var사용을 통해 코드를 간결하게 작성
+>예시
+><pre><code>
 
-
+></pre></code>
 
 속도 등 기획적인 측면에서 수정 필요하지만 외부클래스에서의 접근 불가능한 변수들은 SerializeField
 
