@@ -26,7 +26,7 @@
 
 ###모든 함수/변수는 파스칼과 카멜방식을 합쳐서 사용한다
 
-- 함수는 대문자부터 작성한다
+- 함수는 대문자부터 작성한다. 단어를 여러개
 
 - 변수는 소문자부터 작성한다
 
@@ -44,7 +44,20 @@
 ### 변수/함수이름은 기능을 의미하도록 만든다
 
 - bool반환함수는 앞에 is/has를 붙인다
-
+>예시
+><pre><code>
+>public class NamingSampleClass
+>{ 
+>    public bool IsTrue()
+>    {
+>        return true;
+>    }
+>    public bool HasObject()
+>    {
+>        return true;
+>    }
+>}
+></pre></code>
 - 좌표 등을 표기할 때 변수의 X, Y는 마지막에 _와 함께 붙인다
 
 var
