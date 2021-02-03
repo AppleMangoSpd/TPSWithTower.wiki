@@ -73,14 +73,30 @@ var
 >var _sampleclass = new SampleClass();
 ></pre></code>
 
-속도 등 기획적인 측면에서 수정 필요하지만 외부클래스에서의 접근 불가능한 변수들은 SerializeField
+클래스 네이밍 규칙
+=============
 
-클래스는 대문자부터 작성한다
-인터페이스는 앞에 I붙이기
-추상클래스는 앞에 A붙이기
-열거형은 앞에 E붙이기
+### 모든 클래스는 파스칼 방식을 사용한다
+- 모든 클래스는 대문자부터 작성한다
+   - 인터페이스는 앞에 I를 붙인다
+   - 추상클래스는 앞에 A를 붙인다
+>예시
+><pre><code>public class SampleClass
+>
+>public abstract class ASampleAbstract
+>
+>public interface ISampleInterface
+></pre></code>
 
-접근지정자 명시해주기
+접근제한자
+=============
+
+### 접근제한자는 항상 명시해준다
+
+기획적인 측면에서 수정 필요하지만 외부클래스에서의 접근 불가능한 변수들은 SerializeField
+
 private변수의 get set은 _빼고 변수명으로
 
+주석
+=============
 주석은 줄의 끝이 아닌 별도의 줄에 작성
