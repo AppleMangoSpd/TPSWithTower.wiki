@@ -59,9 +59,8 @@
 ></pre></code>
 - 좌표 등을 표기할 때 변수의 X, Y는 마지막에 _와 함께 붙인다
 >예시
-><pre><code>
->    public float _coord_X;
->    public float _coord_Y;
+><pre><code>public float _coord_X;
+>public float _coord_Y;
 ></pre></code>
 
 
