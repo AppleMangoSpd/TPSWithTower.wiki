@@ -40,7 +40,8 @@ public - protected - private 순으로 작성
 >    public float _sampleFloat;
 >}</pre></code>
 
-###변수/함수이름은 기능을 의미하도록 만든다
+
+### 변수/함수이름은 기능을 의미하도록 만든다
 
 단순 반복문을 돌때도 단순히 알파벳이 아닌 의미가 들어가 있도록 작성한다
 
