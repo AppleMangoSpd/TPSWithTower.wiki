@@ -33,10 +33,14 @@
 - 멤버변수는 _를 붙인다
 
 - 메게변수는 붙이지 않는다
+
 >예시
 ><pre><code>public class SampleClass
 >{
->    public void SampleFunction(float sampleVariable) { }
+>    public void SampleFunction(float sampleVariable) 
+>    {
+>         float localVariable = 10;
+>    }
 >    public float _sampleFloat;
 >}</pre></code>
 
@@ -81,11 +85,11 @@ var
    - 인터페이스는 앞에 I를 붙인다
    - 추상클래스는 앞에 A를 붙인다
 >예시
-><pre><code>public class SampleClass
+><pre><code>public class SampleClass { }
 >
->public abstract class ASampleAbstract
+>public abstract class ASampleAbstract { }
 >
->public interface ISampleInterface
+>public interface ISampleInterface { }
 ></pre></code>
 
 접근제한자
@@ -93,10 +97,20 @@ var
 
 ### 접근제한자는 항상 명시해준다
 
-기획적인 측면에서 수정 필요하지만 외부클래스에서의 접근 불가능한 변수들은 SerializeField
+-기획적인 측면에서 수정이 필요하지만 외부클래스에서의 접근은 불가능한 변수들은 private 선언 후 SerializeField를 적용한다
+><pre><code>[SerializeField]
+>private float _playerSpeed;
+></pre></code>
 
-private변수의 get set은 _빼고 변수명으로
+-private변수의 get set은 이름 앞의 _를 빼고 변수명으로 만든다
+><pre><code>private float _playerHp;
+>public float playerHp
+>{
+>    get;
+>    set;
+>}
+></pre></code>
 
 주석
 =============
-주석은 줄의 끝이 아닌 별도의 줄에 작성
+- 주석은 줄의 끝이 아닌 별도의 줄에 작성한다
