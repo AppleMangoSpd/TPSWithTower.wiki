@@ -114,3 +114,7 @@ var
 주석
 =============
 - 주석은 줄의 끝이 아닌 별도의 줄에 작성한다
+>예시
+><pre><code>//SampleFunc에 대한 주석
+>public void SampleFunc()
+></pre></code>
