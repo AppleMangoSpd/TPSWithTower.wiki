@@ -99,6 +99,8 @@ var
 
 ### 접근제한자는 항상 명시해준다
 
+-interface의 경우는 생략한다
+
 - 기획적인 측면에서 수정이 필요하지만 외부클래스에서의 접근은 불가능한 변수들은 private 선언 후 SerializeField를 적용한다
 ><pre><code>[SerializeField]
 >private float _playerSpeed;
